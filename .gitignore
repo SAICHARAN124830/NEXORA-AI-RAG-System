@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets (NEVER commit .env or API keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+
+# Runtime databases & vector persistence
+database/chroma/
+database/*.db
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite3
+
+# Uploaded PDF documents (preserve directory via .gitkeep)
+documents/*
+!documents/.gitkeep
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
